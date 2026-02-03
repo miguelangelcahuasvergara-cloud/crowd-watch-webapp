@@ -1,0 +1,20 @@
+# Ignorar archivos de dependencias que no necesitamos copiar
+node_modules
+bun.lockb
+npm-debug.log
+yarn.lock
+
+# Ignorar archivos de configuración y desarrollo
+.vscode
+*.tsbuildinfo
+.eslintcache
+coverage
+build
+dist
+
+# Ignorar archivos del sistema
+.DS_Store
+*.log
+
+# Ignorar archivos específicos de documentación o configuraciones adicionales
+docs
